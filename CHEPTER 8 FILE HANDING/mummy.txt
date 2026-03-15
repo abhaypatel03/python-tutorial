@@ -1,0 +1,3 @@
+pubg =1000
+free fire =1999
+cod =454

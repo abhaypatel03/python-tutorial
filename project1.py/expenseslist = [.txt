@@ -1,0 +1,6 @@
+expenseslist = [
+    {"date":"5/3/2026","category":"food","description":"pizza","amount":200},
+    {"date":"5/3/2026","category":"food","description":"pizza","amount":200},{"date":"5/3/2026","category":"food","description":"pizza","amount":200}
+    {"date":"5/3/2026","category":"food","description":"pizza","amount":200}
+]
+ 

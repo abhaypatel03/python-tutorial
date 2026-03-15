@@ -1,0 +1,11 @@
+food={ "abhay", "suaj","rphit","ritik","kela"}
+print(type(food))
+print(food) 
+food.add("ROSHNI")
+print(food)
+food.remove("abhay")
+print(food)
+food.pop()
+print(food)
+emptyset=set()
+print(type(emptyset))
